@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Office temp files
+~$*.csv
+~$*.pbix
+~$*.xlsx
+
+# Temp
+*.tmp
+*.log
+
+# VSCode
+.vscode/
